@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://alnemsa.surge.sh/sitemap.xml
+Sitemap: https://alnemsa.github.io/sitemap.xml
