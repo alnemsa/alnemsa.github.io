@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فحص الإيجار في النمسا 2027 — هل إيجارك قانوني؟ | النمسا بالعربي</title>
+<meta name="description" content="احسب الحد القانوني لإيجار الشقة في النمسا حسب الولاية والمساحة (Richtwertmiete 2026) ونسبة الزيادة المسموحة في 2027.">
+<link rel="stylesheet" href="../assets/style.css">
+<meta property="og:title" content="فحص الإيجار في النمسا 2027 — هل إيجارك قانوني؟ | النمسا بالعربي">
+<meta property="og:description" content="احسب الحد القانوني لإيجار الشقة في النمسا حسب الولاية والمساحة (Richtwertmiete 2026) ونسبة الزيادة المسموحة في 2027.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AT">
+
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="../"><span class="mark">ن</span> النمسا بالعربي</a>
+  <nav class="main"><a href="../">الرئيسية</a><a href="../salary/">حاسبة الراتب</a><a href="../benefits/">معونة الطفل</a><a href="../rent/">فحص الإيجار</a><a href="../sources/">المصادر</a></nav>
+</div></header>
+<main class="wrap">
+
+<h1>فحص الإيجار في النمسا 2027</h1>
+<p class="lead">هل الإيجار الذي تدفعه لبيت قديم (Altbau) ضمن الحد القانوني؟ أدخل الولاية والمساحة والإيجار الأساسي لتعرف الفرق.</p>
+<p class="meta">قيم Richtwertmiete سارية من 1 نيسان 2026 · سقف الزيادة السنوية في 2027: 2%</p>
+
+<div class="tool">
+  <div class="row">
+    <div class="field">
+      <label for="rstate">الولاية</label>
+      <select id="rstate">
+        <option value="Wien">فيينا (Wien) — 6.74 €/م²</option>
+        <option value="Niederösterreich">النمسا السفلى — 6.92 €/م²</option>
+        <option value="Burgenland">بورغنلاند — 6.15 €/م²</option>
+        <option value="Oberösterreich">النمسا العليا — 7.30 €/م²</option>
+        <option value="Salzburg">سالزبورغ — 9.31 €/م²</option>
+        <option value="Steiermark">شتايرمارك — 9.30 €/م²</option>
+        <option value="Kärnten">كارينثيا — 7.89 €/م²</option>
+        <option value="Tirol">تيرول — 8.22 €/م²</option>
+        <option value="Vorarlberg">فورارلبرغ — 10.35 €/م²</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="rsize">مساحة الشقة (م²)</label>
+      <input type="number" id="rsize" value="60" min="10" max="400" step="1">
+    </div>
+  </div>
+  <div class="row">
+    <div class="field">
+      <label for="rrent">الإيجار الأساسي الشهري (بدون Betriebskosten)</label>
+      <input type="number" id="rrent" value="500" min="0" step="10">
+      <div class="hint">الـ Hauptmiete فقط: بدون مصاريف البناء والصيانة والتدفئة.</div>
+    </div>
+    <div class="field">
+      <label for="rcat">فئة الشقة</label>
+      <select id="rcat">
+        <option value="A" selected>A — تجهيز كامل (حمام، تدفئة مركزية)</option>
+        <option value="B">B — تجهيز جيد</option>
+        <option value="C">C — تجهيز بسيط</option>
+        <option value="D">D — بدون تجهيز</option>
+      </select>
+      <div class="hint">فئة الشقة تحدد الحد في العقود القديمة (قبل 1994).</div>
+    </div>
+  </div>
+  <button class="go" id="rentBtn" type="button">افحص الإيجار</button>
+</div>
+
+<div class="tool" id="rentOut" hidden>
+  <div class="big">
+    <div class="box"><div class="k">الحد القانوني التقديري</div><div class="v" id="r-max">—</div><div class="s">حسب Richtwertmiete للمساحة</div></div>
+    <div class="box"><div class="k">إيجارك لكل م²</div><div class="v" id="r-perm2">—</div><div class="s" id="r-diff"></div></div>
+    <div class="box"><div class="k">بعد زيادة 2027 المسموحة</div><div class="v" id="r-2027">—</div><div class="s">سقف 2% من 1 نيسان 2027</div></div>
+  </div>
+  <h3>النتيجة</h3>
+  <div id="r-verdict"></div>
+  <table><tbody id="r-rows"></tbody></table>
+  <p class="small" id="r-note"></p>
+</div>
+
+<h2>ما هو Richtwertmiete؟</h2>
+<p>هو الإيجار الأقصى المسموح قانونًا في «البيوت القديمة» (Altbau) التي يسري عليها قانون الإيجار MRG، للعقود المبرمة بعد 1 آذار 1994. يُحدَّد لكل ولاية بمبلغ ثابت للمتر المربع، وتُحدّثه هيئة الإحصاء النمساوية كل سنة في 1 نيسان.</p>
+<p>القيم السارية من 1 نيسان 2026 (يورو للمتر المربع شهريًا): فيينا 6.74 · النمسا السفلى 6.92 · بورغنلاند 6.15 · النمسا العليا 7.30 · سالزبورغ 9.31 · شتايرمارك 9.30 · كارينثيا 7.89 · تيرول 8.22 · فورارلبرغ 10.35.</p>
+
+<h2>متى لا ينطبق هذا الفحص؟</h2>
+<ul>
+  <li>البيوت الجديدة (Neubau) والمباني المرخّصة بعد 1945 أو 1953 حسب الحالة.</li>
+  <li>شقق التعاونيات (Genossenschaft) والإسكان المدعوم، التي تخضع لقوانين أخرى.</li>
+  <li>العقود المفروشة بالكامل (حسب التفاصيل) والعقارات التجارية.</li>
+  <li>العقود القديمة جدًا (قبل 1 آذار 1994) حيث يُطبَّق «إيجار الفئة» (Kategoriemiete): A 4.51 · B 3.38 · C 2.25 · D 1.13 يورو للمتر المربع.</li>
+</ul>
+
+<h2>ماذا يجوز للمالك أن يرفع؟</h2>
+<p>قانون Richtwert يسمح برفع قيمة الإيجار المرجعية في 1 نيسان من كل سنة بنسبة محددة: 1% في 2026، و<strong>2% كحد أقصى في 1 نيسان 2027</strong>. أما مصاريف البناء (Betriebskosten) فتُحسب على أساس التكلفة الفعلية وليست مبلغًا ثابتًا. الزيادة في غير هذه الحالات تحتاج أساسًا قانونيًا أو موافقة.</p>
+<div class="note">هذا فحص أولي وليس تقييمًا قانونيًا ملزمًا. القانون يسمح بزوائد وحسومات على الموقع والتجهيز تصل إلى 30%، وفي فيينا «بدل موقع» (Lagezuschlag) بقواعد خاصة. إذا كان الفرق كبيرًا، خذ العقد إلى <a href="https://www.arbeiterkammer.at/beratung/wohnen/miete/index.html" target="_blank" rel="noopener">غرفة العمال (AK)</a> أو <a href="https://www.mietervereinigung.at/" target="_blank" rel="noopener">جمعية المستأجرين</a> — الفحص مجاني أو رمزي، وقد يُعيد لك المال.</div>
+
+<h2>المصادر</h2>
+<p class="small">آخر تحقق من الأرقام والصفحات: 1 كانون الثاني (يناير) 2027. كل رقم في هذه الصفحة مأخوذ من هذه المصادر الرسمية.</p>
+<ul class="src"><li><a href="https://www.statistik.at/fileadmin/pages/2114/VOe_Richtwerte_Kategoriemieten_20260401.pdf" rel="nofollow noopener" target="_blank">Statistik Austria — Richtwerte und Kategoriebeträge ab 1.4.2026 (PDF)</a></li><li><a href="https://www.statistik.at/statistiken/bevoelkerung-und-soziales/wohnen/richtwerte-und-kategoriebetraege" rel="nofollow noopener" target="_blank">Statistik Austria — صفحة Richtwerte und Kategoriebeträge</a></li><li><a href="https://www.ris.bka.gv.at/" rel="nofollow noopener" target="_blank">Richtwertgesetz §5 — سقف الزيادة (1% في 2026 و2% في 1.4.2027)</a></li><li><a href="https://www.arbeiterkammer.at/beratung/wohnen/miete/index.html" rel="nofollow noopener" target="_blank">Arbeiterkammer — الإيجار في البيوت القديمة والحدود القانونية</a></li></ul>
+</main>
+<footer class="site"><div class="wrap">
+  <div>
+    <strong>النمسا بالعربي</strong> — معلومات عن المال والأوراق في النمسا.<br>
+    معلومات عامة، وليست استشارة ضريبية أو قانونية. آخر تحقق من الأرقام: 1 كانون الثاني (يناير) 2027.
+  </div>
+  <div>
+    <a href="../sources/">المصادر</a> ·
+    <a href="../method/">طريقة الحساب</a> ·
+    <a href="../about/">عن الموقع</a> ·
+    <a href="../privacy/">الخصوصية</a> ·
+    <a href="../imprint/">بيانات الناشر</a>
+  </div>
+</div></footer>
+
+<script>
+(function(){
+  var RW = {Wien:6.74,Niederösterreich:6.92,Burgenland:6.15,Oberösterreich:7.30,Salzburg:9.31,Steiermark:9.30,'Kärnten':7.89,Tirol:8.22,Vorarlberg:10.35};
+  var KAT = {A:4.51,B:3.38,C:2.25,D:1.13};
+  var f2 = new Intl.NumberFormat('de-AT',{style:'currency',currency:'EUR',minimumFractionDigits:2,maximumFractionDigits:2});
+  function v(id){ return parseFloat(document.getElementById(id).value)||0; }
+  function run(){
+    var st=document.getElementById('rstate').value, m2=v('rsize'), rent=v('rrent'), cat=document.getElementById('rcat').value;
+    var rw=RW[st], max=rw*m2, katMax=KAT[cat]*m2;
+    var perM2 = m2>0 ? rent/m2 : 0;
+    document.getElementById('rentOut').hidden=false;
+    document.getElementById('r-max').textContent=f2.format(max);
+    document.getElementById('r-perm2').textContent=f2.format(perM2);
+    document.getElementById('r-diff').textContent = (perM2-rw>=0?'+':'')+f2.format(perM2-rw)+' عن قيمة الولاية';
+    document.getElementById('r-2027').textContent=f2.format(max*1.02);
+    var verdict='';
+    if (rent<=max) verdict='<div class="big"><div class="box" style="background:#eef7f1;border-color:#cfe8d9"><div class="k">النتيجة</div><div class="v" style="color:#1c7c54;font-size:20px">ضمن الحد القانوني</div><div class="s">إيجارك الأساسي أقل أو يساوي الحد المحسوب لهذه المساحة.</div></div></div>';
+    else if (rent<=max*1.3) verdict='<div class="big"><div class="box" style="background:#fdf7ea;border-color:#ecdcb8"><div class="k">النتيجة</div><div class="v" style="color:#8a6a1f;font-size:20px">فوق الحد، وقد يكون مشروعًا</div><div class="s">القانون يسمح بزوائد تصل إلى 30% على الموقع والتجهيز. اطلب من المالك تفصيل الزوائد.</div></div></div>';
+    else verdict='<div class="big"><div class="box" style="background:#fbf0f0;border-color:#eed3d3"><div class="k">النتيجة</div><div class="v" style="color:#a83232;font-size:20px">أعلى من الحد بكثير</div><div class="s">الفرق كبير ويستحق فحصًا لدى AK أو جمعية المستأجرين قبل التوقيع أو الدفع.</div></div></div>';
+    document.getElementById('r-verdict').innerHTML=verdict;
+    var rows='';
+    rows += '<tr><td>قيمة Richtwert للولاية</td><td class="num">'+f2.format(rw)+' / م²</td></tr>';
+    rows += '<tr><td>الحد المحسوب ('+rw.toFixed(2)+' × '+m2+' م²)</td><td class="num">'+f2.format(max)+'</td></tr>';
+    rows += '<tr><td>النطاق مع زوائد 30%</td><td class="num">حتى '+f2.format(max*1.3)+'</td></tr>';
+    rows += '<tr><td>إيجار الفئة '+cat+' لعقد قديم جدًا</td><td class="num">'+f2.format(katMax)+'</td></tr>';
+    rows += '<tr><td>إيجارك الأساسي</td><td class="num">'+f2.format(rent)+'</td></tr>';
+    rows += '<tr><td>الحد بعد زيادة 2% في 1.4.2027</td><td class="num">'+f2.format(max*1.02)+'</td></tr>';
+    document.getElementById('r-rows').innerHTML=rows;
+    document.getElementById('r-note').textContent='المبلغ لا يشمل مصاريف البناء (Betriebskosten) ولا التدفئة ولا الضرائب. هذه القيم تنطبق على شقق MRG في البيوت القديمة فقط.';
+  }
+  ['rstate','rsize','rrent','rcat'].forEach(function(id){
+    var el=document.getElementById(id); el.addEventListener('input',run); el.addEventListener('change',run);
+  });
+  document.getElementById('rentBtn').addEventListener('click',run);
+  run();
+})();
+</script>
+
+</body>
+</html>

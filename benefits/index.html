@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>معونة الطفل والبدلات العائلية في النمسا 2027 | النمسا بالعربي</title>
+<meta name="description" content="احسب معونة الطفل 2027 في النمسا حسب عمر كل طفل وعدد الأطفال، مع بدل الطفل وبدل بداية المدرسة وبونوس العائلة.">
+<link rel="stylesheet" href="../assets/style.css">
+<meta property="og:title" content="معونة الطفل والبدلات العائلية في النمسا 2027 | النمسا بالعربي">
+<meta property="og:description" content="احسب معونة الطفل 2027 في النمسا حسب عمر كل طفل وعدد الأطفال، مع بدل الطفل وبدل بداية المدرسة وبونوس العائلة.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AT">
+
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="../"><span class="mark">ن</span> النمسا بالعربي</a>
+  <nav class="main"><a href="../">الرئيسية</a><a href="../salary/">حاسبة الراتب</a><a href="../benefits/">معونة الطفل</a><a href="../rent/">فحص الإيجار</a><a href="../sources/">المصادر</a></nav>
+</div></header>
+<main class="wrap">
+
+<h1>معونة الطفل والبدلات العائلية في النمسا 2027</h1>
+<p class="lead">كم تستلم عائلتك شهريًا من معونة الطفل (Familienbeihilfe) وبدل الطفل، وكم بونوس العائلة الذي يخفّض ضريبتك؟</p>
+<p class="meta">مبالغ 2025–2027 ثابتة قانونًا · تُدفع من مكتب الضرائب (Finanzamt Österreich)</p>
+
+<div class="tool">
+  <div class="row">
+    <div class="field"><label for="b0">أطفال من الولادة حتى 2 سنوات</label><input type="number" id="b0" value="0" min="0" max="15"></div>
+    <div class="field"><label for="b3">أطفال من 3 حتى 9 سنوات</label><input type="number" id="b3" value="1" min="0" max="15"></div>
+  </div>
+  <div class="row">
+    <div class="field"><label for="b10">أطفال من 10 حتى 18 سنة</label><input type="number" id="b10" value="0" min="0" max="15"></div>
+    <div class="field"><label for="b19">أطفال فوق 18 (معونة مستمرة)</label><input type="number" id="b19" value="0" min="0" max="15"></div>
+  </div>
+  <div class="row">
+    <div class="field"><label for="b615">منهم بين 6 و15 سنة (لبدل بداية المدرسة)</label><input type="number" id="b615" value="0" min="0" max="15">
+      <div class="hint">يُدفع 121.40 يورو مرة واحدة مع معونة شهر آب/أغسطس.</div></div>
+    <div class="field"><label for="bincome">دخل الأسرة الخاضع للضريبة (سنويًا)</label><input type="number" id="bincome" value="0" min="0" step="1000">
+      <div class="hint">مطلوب فقط لفحص «بدل تعدد الأطفال» (Mehrkindzuschlag).</div></div>
+  </div>
+  <button class="go" id="benBtn" type="button">احسب معونات العائلة</button>
+</div>
+
+<div class="tool" id="benOut" hidden>
+  <div class="big">
+    <div class="box"><div class="k">معونة الطفل شهريًا</div><div class="v" id="b-fb">—</div><div class="s">تُدفع كل شهر</div></div>
+    <div class="box"><div class="k">بدل الطفل شهريًا</div><div class="v" id="b-kab">—</div><div class="s">يُدفع تلقائيًا مع المعونة</div></div>
+    <div class="box"><div class="k">المجموع الشهري</div><div class="v" id="b-total">—</div><div class="s" id="b-total-sub"></div></div>
+  </div>
+  <h3>التفصيل</h3>
+  <table><tbody id="b-rows"></tbody></table>
+  <p class="small" id="b-note"></p>
+</div>
+
+<h2>كيف تُحسب معونة الطفل 2027</h2>
+<p>المبلغ الشهري لكل طفل يعتمد على عمره، ويُزاد لكل طفل بحسب عدد الأطفال في العائلة (Geschwisterstaffel):</p>
+<table>
+  <thead><tr><th>عمر الطفل</th><th class="num">المعونة الشهرية</th></tr></thead>
+  <tbody>
+    <tr><td>من الولادة</td><td class="num">138.40 €</td></tr>
+    <tr><td>من 3 سنوات</td><td class="num">148.00 €</td></tr>
+    <tr><td>من 10 سنوات</td><td class="num">171.80 €</td></tr>
+    <tr><td>من 19 سنة (بتعليم مستمر)</td><td class="num">200.40 €</td></tr>
+  </tbody>
+</table>
+<table>
+  <thead><tr><th>عدد الأطفال</th><th class="num">زيادة لكل طفل</th></tr></thead>
+  <tbody>
+    <tr><td>طفلان</td><td class="num">+ 8.60 €</td></tr>
+    <tr><td>3 أطفال</td><td class="num">+ 21.10 €</td></tr>
+    <tr><td>4 أطفال</td><td class="num">+ 32.10 €</td></tr>
+    <tr><td>5 أطفال</td><td class="num">+ 38.90 €</td></tr>
+    <tr><td>6 أطفال</td><td class="num">+ 43.40 €</td></tr>
+    <tr><td>7 أطفال وأكثر</td><td class="num">+ 63.10 €</td></tr>
+  </tbody>
+</table>
+<p>ويُضاف تلقائيًا <strong>بدل الطفل (Kinderabsetzbetrag) 70.90 يورو شهريًا</strong> لكل طفل، ولا يحتاج طلبًا منفصلًا. وطفل بإعاقة كبيرة تُزاد معونته 189.20 يورو شهريًا.</p>
+
+<h3>بدل بداية المدرسة</h3>
+<p>121.40 يورو مرة واحدة في السنة مع معونة شهر آب/أغسطس، لكل طفل بين 6 و15 سنة، بدون طلب.</p>
+
+<h3>بدل تعدد الأطفال (Mehrkindzuschlag)</h3>
+<p>24.40 يورو شهريًا للطفل الثالث وكل طفل بعده، بشرط ألا يتجاوز دخل الأسرة الخاضع للضريبة في السنة السابقة 55,000 يورو. يُطلب سنويًا من مكتب الضرائب مع التصريح الضريبي، وليس تلقائيًا.</p>
+
+<h3>بونوس العائلة بلس (Familienbonus Plus)</h3>
+<p>هذا ليس مبلغًا نقديًا بل خصم من ضريبة الأجر: 2,000.16 يورو سنويًا لكل طفل تحت 18، و700.08 يورو لطفل فوق 18 ما زالت معونته تُدفع. يُخصم شهريًا من ضريبتك عبر صاحب العمل.</p>
+<div class="note"><strong>تغيير 2027:</strong> الكامل (100%) صار مخصصًا لطفل تحت 4 سنوات أو طفل بإعاقة كبيرة. من 4 سنوات فما فوق يُقسَّم بين الوالدين 75:25 أو 50:50. إذا لم تختر، تُطبَّق القاعدة الافتراضية على صاحب العمل — راجع قسم الرواتب عندك. الحاسبة في صفحة <a href="../salary/">الراتب</a> تحسب أثر أي نسبة تختارها.</div>
+
+<h3>من يطلب المعونة ومتى؟</h3>
+<p>الطلب يقدَّم إلى مكتب الضرائب (Finanzamt Österreich) بالنموذج الخاص بمعونة الطفل، ومع الوثائق: شهادة الميلاد، إثبات السكن، وأثبات الدراسة أو التدريب للطفل الكبير. المعونة تُدفع من الشهر الذي تتوفر فيه الشروط، وللمغتربين الجدد: قدّم الطلب مبكرًا لأن الدفع يبدأ من تاريخ الاستحقاق لا من تاريخ الطلب.</p>
+
+<h2>المصادر</h2>
+<p class="small">آخر تحقق من الأرقام والصفحات: 1 كانون الثاني (يناير) 2027. كل رقم في هذه الصفحة مأخوذ من هذه المصادر الرسمية.</p>
+<ul class="src"><li><a href="https://www.bundeskanzleramt.gv.at/agenda/familie/familienbeihilfe/basisinformation-zur-familienbeihilfe/familienbeihilfenbetraege.html" rel="nofollow noopener" target="_blank">Bundeskanzleramt — مبالغ معونة الطفل (2025–2027)</a></li><li><a href="https://www.oesterreich.gv.at/de/themen/familie_und_partnerschaft/familienbeihilfe/Seite.080714" rel="nofollow noopener" target="_blank">oesterreich.gv.at — معونة الطفل: الشروط والطلب</a></li><li><a href="https://www.bmf.gv.at/themen/steuern/arbeitnehmerveranlagung/steuertarif-steuerabsetzbetraege/familienbonusplus-faq/faq-familienbonus-plus-ab-2027.html" rel="nofollow noopener" target="_blank">BMF — بونوس العائلة بلس اعتبارًا من 2027 (التقسيم الجديد)</a></li><li><a href="https://www.finanz.at/news/absetzbetraege-2027-weniger-steuern-11760/" rel="nofollow noopener" target="_blank">Finanz.at — بدلات 2027: بدل الطفل وبونوس العائلة</a></li></ul>
+</main>
+<footer class="site"><div class="wrap">
+  <div>
+    <strong>النمسا بالعربي</strong> — معلومات عن المال والأوراق في النمسا.<br>
+    معلومات عامة، وليست استشارة ضريبية أو قانونية. آخر تحقق من الأرقام: 1 كانون الثاني (يناير) 2027.
+  </div>
+  <div>
+    <a href="../sources/">المصادر</a> ·
+    <a href="../method/">طريقة الحساب</a> ·
+    <a href="../about/">عن الموقع</a> ·
+    <a href="../privacy/">الخصوصية</a> ·
+    <a href="../imprint/">بيانات الناشر</a>
+  </div>
+</div></footer>
+
+<script>
+(function(){
+  var f2 = new Intl.NumberFormat('de-AT',{style:'currency',currency:'EUR',minimumFractionDigits:2,maximumFractionDigits:2});
+  function v(id){ return parseFloat(document.getElementById(id).value)||0; }
+  function staffel(n){ return n<=1?0 : n===2?8.6 : n===3?21.1 : n===4?32.1 : n===5?38.9 : n===6?43.4 : 63.1; }
+  function run(){
+    var n0=v('b0'), n3=v('b3'), n10=v('b10'), n19=v('b19'), n615=v('b615'), inc=v('bincome');
+    var kids = n0+n3+n10+n19;
+    var base = n0*138.40 + n3*148.00 + n10*171.80 + n19*200.40;
+    var st = staffel(kids)*kids;
+    var fb = base + st;
+    var kab = kids*70.90;
+    var mk = (kids>=3 && inc<=55000) ? (kids-2)*24.40 : 0;
+    var school = n615*121.40;
+    document.getElementById('benOut').hidden=false;
+    document.getElementById('b-fb').textContent = f2.format(fb);
+    document.getElementById('b-kab').textContent = f2.format(kab);
+    document.getElementById('b-total').textContent = f2.format(fb+kab+mk);
+    document.getElementById('b-total-sub').textContent = mk>0 ? 'مع بدل تعدد الأطفال' : 'معونة + بدل الطفل';
+    var rows='';
+    rows += '<tr><td>معونة الطفل الأساسية ('+kids+' أطفال)</td><td class="num">'+f2.format(base)+'</td></tr>';
+    if (st>0) rows += '<tr><td>زيادة تعدد الأطفال ('+staffel(kids).toFixed(2)+' لكل طفل)</td><td class="num">+ '+f2.format(st)+'</td></tr>';
+    rows += '<tr><td>بدل الطفل (70.90 × '+kids+')</td><td class="num">+ '+f2.format(kab)+'</td></tr>';
+    if (mk>0) rows += '<tr><td>بدل تعدد الأطفال (24.40 × '+(kids-2)+')</td><td class="num">+ '+f2.format(mk)+'</td></tr>';
+    rows += '<tr><td><strong>المجموع الشهري</strong></td><td class="num"><strong>'+f2.format(fb+kab+mk)+'</strong></td></tr>';
+    rows += '<tr><td>المجموع السنوي</td><td class="num">'+f2.format((fb+kab+mk)*12)+'</td></tr>';
+    if (school>0) rows += '<tr><td>بدل بداية المدرسة (مرة واحدة في آب)</td><td class="num">'+f2.format(school)+'</td></tr>';
+    rows += '<tr><td>بونوس العائلة (خصم ضريبي سنوي، لكل طفل 2,000.16 أو 700.08)</td><td class="num">'+f2.format(n0*2000.16+n3*2000.16+n10*2000.16+n19*700.08)+'</td></tr>';
+    document.getElementById('b-rows').innerHTML = rows;
+    var note = '';
+    if (kids===0) note = 'أدخل عدد الأطفال لحساب المعونة.';
+    else if (mk===0 && kids>=3) note = 'بدل تعدد الأطفال يحتاج دخلًا سنويًا لا يتجاوز 55,000 يورو، ويُطلب سنويًا من مكتب الضرائب.';
+    else note = 'هذه مبالغ 2027 الثابتة قانونًا. أي تغيير في عدد الأطفال أو أعمارهم يغيّر المبلغ من الشهر التالي.';
+    document.getElementById('b-note').textContent = note;
+  }
+  ['b0','b3','b10','b19','b615','bincome'].forEach(function(id){
+    var el=document.getElementById(id); el.addEventListener('input',run); el.addEventListener('change',run);
+  });
+  document.getElementById('benBtn').addEventListener('click',run);
+  run();
+})();
+</script>
+
+</body>
+</html>

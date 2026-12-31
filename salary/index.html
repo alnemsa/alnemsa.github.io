@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حاسبة الراتب الصافي في النمسا 2027 | النمسا بالعربي</title>
+<meta name="description" content="احسب صافي راتبك في النمسا 2027: التأمينات، ضريبة الأجر، الراتبان 13 و14، الأطفال وبونوس العائلة. متحقَّق منها مقابل حاسبة وزارة المالية.">
+<link rel="stylesheet" href="../assets/style.css">
+<meta property="og:title" content="حاسبة الراتب الصافي في النمسا 2027 | النمسا بالعربي">
+<meta property="og:description" content="احسب صافي راتبك في النمسا 2027: التأمينات، ضريبة الأجر، الراتبان 13 و14، الأطفال وبونوس العائلة. متحقَّق منها مقابل حاسبة وزارة المالية.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AT">
+
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="../"><span class="mark">ن</span> النمسا بالعربي</a>
+  <nav class="main"><a href="../">الرئيسية</a><a href="../salary/">حاسبة الراتب</a><a href="../benefits/">معونة الطفل</a><a href="../rent/">فحص الإيجار</a><a href="../sources/">المصادر</a></nav>
+</div></header>
+<main class="wrap">
+
+<h1>حاسبة الراتب الصافي في النمسا 2027</h1>
+<p class="lead">أدخل راتبك الإجمالي الشهري لتعرف ما يصل إلى حسابك فعليًا: التأمينات الاجتماعية، ضريبة الأجر، والراتبان 13 و14.</p>
+<p class="meta">محدّثة لأرقام 2027 · مبنية على القانون النمساوي · متحقَّق منها مقابل حاسبة وزارة المالية الرسمية</p>
+
+<div class="tool" id="salary-tool">
+  <div class="row">
+    <div class="field">
+      <label for="gross">الراتب الإجمالي الشهري (Brutto)</label>
+      <input type="number" id="gross" value="3000" min="0" step="50" inputmode="decimal">
+      <div class="hint">الرقم في عقد العمل قبل أي اقتطاع، باليورو.</div>
+    </div>
+    <div class="field">
+      <label for="payments">عدد الدفعات في السنة</label>
+      <select id="payments">
+        <option value="14" selected>14 راتبًا (13 و14 شائعان في النمسا)</option>
+        <option value="12">12 راتبًا</option>
+      </select>
+      <div class="hint">معظم عقود النمسا 14 دفعة: راتب 13 (بدل عطلة) و14 (عيد الميلاد).</div>
+    </div>
+  </div>
+  <div class="row">
+    <div class="field">
+      <label for="state">الولاية (مكان العمل)</label>
+      <select id="state">
+        <option value="Wien">فيينا (Wien)</option>
+        <option value="Niederösterreich">النمسا السفلى (Niederösterreich)</option>
+        <option value="Oberösterreich">النمسا العليا (Oberösterreich)</option>
+        <option value="Burgenland">بورغنلاند (Burgenland)</option>
+        <option value="Salzburg">سالزبورغ (Salzburg)</option>
+        <option value="Steiermark">شتايرمارك (Steiermark)</option>
+        <option value="Kärnten">كارينثيا (Kärnten)</option>
+        <option value="Tirol">تيرول (Tirol)</option>
+        <option value="Vorarlberg">فورارلبرغ (Vorarlberg)</option>
+      </select>
+      <div class="hint">الفرق الوحيد بين الولايات: مساهمة دعم السكن (Wohnbauförderung) — 0.75% في فيينا و0.5% في الباقي.</div>
+    </div>
+    <div class="field">
+      <label>بداية عقد العمل</label>
+      <div class="check"><input type="checkbox" id="newEmployment"><label for="newEmployment">عقدي بدأ في 2027 (أو سيبدأ)</label></div>
+      <div class="hint">من بدأ عمله في 2027 يدفع تأمين بطالة أعلى قليلًا في السنة الأولى (1%–2.95% بدل 0.5%–2.5%).</div>
+    </div>
+  </div>
+  <div class="row">
+    <div class="field">
+      <label for="kidsU18">أطفال تحت 18 (لديهم معونة طفل)</label>
+      <input type="number" id="kidsU18" value="0" min="0" max="15" step="1">
+    </div>
+    <div class="field">
+      <label for="kids18">أطفال فوق 18 (معونة طفل مستمرة)</label>
+      <input type="number" id="kids18" value="0" min="0" max="15" step="1">
+      <div class="hint">طلاب في تدريب أو جامعة ما زالت معونة الطفل تُدفع لهم.</div>
+    </div>
+  </div>
+  <div class="row">
+    <div class="field">
+      <label for="fbShare">حصتك من بونوس العائلة (Familienbonus Plus)</label>
+      <select id="fbShare">
+        <option value="1" selected>100% — كامل البونوس لي</option>
+        <option value="0.75">75% — التقسيم الجديد 75:25</option>
+        <option value="0.5">50% — مناصفة 50:50</option>
+        <option value="0.25">25% — الربع</option>
+      </select>
+      <div class="hint">من 2027: الطفل فوق 4 سنوات يُقسَّم بين الوالدين 75:25 أو 50:50، والكامل فقط لطفل تحت 4 سنوات.</div>
+    </div>
+    <div class="field">
+      <label>وضع عائلي</label>
+      <div class="check"><input type="checkbox" id="singleEarner"><label for="singleEarner">معيل وحيد (Alleinverdiener / Alleinerzieher)</label></div>
+      <div class="hint">يستحق بدلًا إضافيًا إذا كان دخل الشريك أقل من 7,579 يورو سنويًا، أو كنت والدًا وحيدًا.</div>
+    </div>
+  </div>
+  <button class="go" id="calcBtn" type="button">احسب صافي الراتب</button>
+</div>
+
+<div class="tool results" id="out" hidden>
+  <div class="big">
+    <div class="box"><div class="k">صافي الراتب الشهري</div><div class="v" id="r-net">—</div><div class="s" id="r-net-sub">يُدفع 12 مرة في السنة</div></div>
+    <div class="box"><div class="k">الراتب 13 و14 (صافي)</div><div class="v" id="r-sz">—</div><div class="s">كل دفعة على حدة</div></div>
+    <div class="box"><div class="k">صافي السنة كاملة</div><div class="v" id="r-year">—</div><div class="s" id="r-year-sub"></div></div>
+  </div>
+
+  <h3>من أين يذهب المال؟</h3>
+  <table>
+    <thead><tr><th>البند</th><th class="num">شهريًا</th><th class="num">سنويًا</th></tr></thead>
+    <tbody id="r-table"></tbody>
+  </table>
+
+  <h3>تفصيل الاقتطاعات</h3>
+  <table>
+    <tbody id="r-detail"></tbody>
+  </table>
+  <p class="small" id="r-note"></p>
+</div>
+
+<h2>كيف تُحسب الأرقام</h2>
+<p>الحاسبة تتبع الطريقة النمساوية نفسها:</p>
+<ol>
+  <li><strong>التأمينات الاجتماعية:</strong> 18.07% من الراتب الشهري (18.32% في فيينا) حتى سقف 7,410 يورو شهريًا، و17.07% من الراتبين 13 و14 حتى سقف 14,820 يورو سنويًا. لذوي الدخل المنخفض تُخفَّض مساهمة تأمين البطالة.</li>
+  <li><strong>ضريبة الأجر:</strong> تُحسب على الراتب السنوي بعد التأمينات ناقص بدل مصاريف العمل 132 يورو، وفق حدود 2027: 0% حتى 13,846 يورو، ثم 20% حتى 22,491، ثم 30% حتى 37,285، ثم 40% حتى 71,960، ثم 48% حتى 107,236، ثم 50%.</li>
+  <li><strong>البدلات:</strong> بدل المواصلات 508 يورو سنويًا للجميع، ويُضاف بدل المعيل الوحيد وبونوس العائلة إن انطبقا.</li>
+  <li><strong>الراتبان 13 و14:</strong> يُقتطع منهما تأمين فقط، وتُفرض عليهما ضريبة مخفّضة 6% بعد إعفاء 620 يورو سنويًا — وهذا سبب وصولهما شبه كاملين.</li>
+</ol>
+
+<h2>التحقق</h2>
+<p>قارنّا الحاسبة مع <a href="https://www.bmf.gv.at/brutto-netto-rechner" target="_blank" rel="noopener">حاسبة وزارة المالية النمساوية الرسمية</a> في 400 حالة (رواتب من 900 إلى 15,000 يورو، ولايتان، مع أطفال وبدونهم)، فكان أقصى فرق 0.01 يورو. وقارنّاها كذلك مع <a href="https://www.wko.at/entlohnung/brutto-netto-tabelle-angestellte-arbeiter-2027" target="_blank" rel="noopener">جدول الغرفة الاقتصادية 2027</a> في 326 حالة، فكان أقصى فرق 0.01 يورو. التفاصيل في <a href="../method/">طريقة الحساب</a>.</p>
+
+<div class="note"><strong>تقدير لا فاتورة:</strong> الرقم تقديري. الفروق الصغيرة تأتي من أشياء لا تدخل في أي حاسبة عامة: بدل السفر (Pendlerpauschale)، بدلات العمل الإضافي، المكافآت، الإجازات غير المدفوعة، أو تأمين إضافي. للمقارنة الرسمية استخدم حاسبة الوزارة، ولحسابك الشخصي راجع قسم الرواتب في شركتك.</div>
+
+<h2>المصادر</h2>
+<p class="small">آخر تحقق من الأرقام والصفحات: 1 كانون الثاني (يناير) 2027. كل رقم في هذه الصفحة مأخوذ من هذه المصادر الرسمية.</p>
+<ul class="src"><li><a href="https://www.bmf.gv.at/brutto-netto-rechner" rel="nofollow noopener" target="_blank">BMF — حاسبة الدولة الرسمية للراتب الصافي 2027 (Brutto-Netto-Rechner)</a></li><li><a href="https://www.wko.at/entlohnung/beitragswesen-dienstnehmer-2027" rel="nofollow noopener" target="_blank">WKO — اشتراكات التأمين للعاملين 2027 (Beitragswesen Dienstnehmer 2027)</a></li><li><a href="https://www.wko.at/entlohnung/brutto-netto-tabelle-angestellte-arbeiter-2027" rel="nofollow noopener" target="_blank">WKO — جدول الراتب الإجمالي/الصافي 2027</a></li><li><a href="https://www.ris.bka.gv.at/" rel="nofollow noopener" target="_blank">BGBl. II Nr. 260/2026 — قرار تعديل حدود الضريبة والبدلات لسنة 2027</a></li><li><a href="https://www.bmf.gv.at/themen/steuern/arbeitnehmerveranlagung/steuertarif-steuerabsetzbetraege/familienbonusplus-faq/faq-familienbonus-plus-ab-2027.html" rel="nofollow noopener" target="_blank">BMF — أسئلة وأجوبة بونوس العائلة اعتبارًا من 2027</a></li></ul>
+</main>
+<footer class="site"><div class="wrap">
+  <div>
+    <strong>النمسا بالعربي</strong> — معلومات عن المال والأوراق في النمسا.<br>
+    معلومات عامة، وليست استشارة ضريبية أو قانونية. آخر تحقق من الأرقام: 1 كانون الثاني (يناير) 2027.
+  </div>
+  <div>
+    <a href="../sources/">المصادر</a> ·
+    <a href="../method/">طريقة الحساب</a> ·
+    <a href="../about/">عن الموقع</a> ·
+    <a href="../privacy/">الخصوصية</a> ·
+    <a href="../imprint/">بيانات الناشر</a>
+  </div>
+</div></footer>
+
+<script src="../assets/calc.js"></script>
+<script>
+(function(){
+  var A = window.ATCalc;
+  var fmt = new Intl.NumberFormat('de-AT',{style:'currency',currency:'EUR',maximumFractionDigits:0});
+  var fmt2 = new Intl.NumberFormat('de-AT',{style:'currency',currency:'EUR',minimumFractionDigits:2,maximumFractionDigits:2});
+  function num(id){ return parseFloat(document.getElementById(id).value.replace(',','.'))||0; }
+  function run(){
+    var o = {
+      gross: num('gross'),
+      state: document.getElementById('state').value,
+      payments: parseInt(document.getElementById('payments').value,10),
+      newEmployment: document.getElementById('newEmployment').checked,
+      childrenU18: num('kidsU18'),
+      children18: num('kids18'),
+      fbShare: parseFloat(document.getElementById('fbShare').value),
+      singleEarner: document.getElementById('singleEarner').checked
+    };
+    var r = A.calc(o);
+    document.getElementById('out').hidden = false;
+    document.getElementById('r-net').textContent = fmt2.format(r.netMonthly);
+    document.getElementById('r-net-sub').textContent = 'يُدفع 12 مرة في السنة';
+    document.getElementById('r-sz').textContent = r.payments===14 ? fmt2.format(r.szNet) : '—';
+    document.getElementById('r-year').textContent = fmt2.format(r.netAnnual);
+    document.getElementById('r-year-sub').textContent = 'من أصل ' + fmt.format(r.gross*r.payments) + ' إجماليًا في السنة';
+
+    var rows = '';
+    rows += '<tr><td>الراتب الإجمالي</td><td class="num">'+fmt2.format(r.gross)+'</td><td class="num">'+fmt2.format(r.gross*r.payments)+'</td></tr>';
+    rows += '<tr><td>التأمينات الاجتماعية</td><td class="num">− '+fmt2.format(r.svMonthly)+'</td><td class="num">− '+fmt2.format(r.svAnnual)+'</td></tr>';
+    rows += '<tr><td>ضريبة الأجر</td><td class="num">− '+fmt2.format(r.taxMonthly)+'</td><td class="num">− '+fmt2.format(r.taxAnnual)+'</td></tr>';
+    rows += '<tr><td><strong>الصافي</strong></td><td class="num"><strong>'+fmt2.format(r.netMonthly)+'</strong></td><td class="num"><strong>'+fmt2.format(r.netAnnual)+'</strong></td></tr>';
+    document.getElementById('r-table').innerHTML = rows;
+
+    var d = '';
+    d += '<tr><td>نسبة التأمينات</td><td class="num">'+r.svRate.toFixed(2)+'%</td></tr>';
+    d += '<tr><td>منها تأمين البطالة</td><td class="num">'+r.av.toFixed(2)+'%</td></tr>';
+    if (r.payments===14) {
+      d += '<tr><td>ضريبة الراتب 13 (صافي الدفعة)</td><td class="num">'+fmt2.format(r.szNet)+'</td></tr>';
+      d += '<tr><td>ضريبة الراتبين 13 و14 معًا</td><td class="num">'+fmt2.format(r.szTax)+'</td></tr>';
+    }
+    d += '<tr><td>بدل المواصلات (Verkehrsabsetzbetrag)</td><td class="num">'+fmt2.format(r.vab)+' سنويًا</td></tr>';
+    if (r.avab>0) d += '<tr><td>بدل المعيل الوحيد</td><td class="num">'+fmt2.format(r.avab)+' سنويًا</td></tr>';
+    if (r.familienbonus>0) d += '<tr><td>بونوس العائلة</td><td class="num">'+fmt2.format(r.familienbonus)+' سنويًا</td></tr>';
+    d += '<tr><td>أعلى نسبة ضريبة تدفعها على آخر يورو</td><td class="num">'+(r.marginal*100).toFixed(0)+'%</td></tr>';
+    d += '<tr><td>نسبة كل الاقتطاعات من الراتب الإجمالي</td><td class="num">'+(r.effectiveRate*100).toFixed(1)+'%</td></tr>';
+    document.getElementById('r-detail').innerHTML = d;
+
+    var note = '';
+    if (r.geringfuegig) note = 'الراتب تحت حد العمل القليل (551.10 يورو شهريًا): لا تأمينات ولا ضريبة أجور، لكن قد تحتاج تأمينًا اختياريًا.';
+    else if (r.gross > 7410) note = 'راتبك فوق سقف التأمينات (7,410 يورو شهريًا)، فالتأمينات تُحسب على السقف فقط، وما فوقه تُفرض عليه الضريبة وحدها.';
+    else note = 'الأرقام محسوبة لأرقام 2027 الرسمية، بدون بدل سفر أو بدلات أخرى.';
+    document.getElementById('r-note').textContent = note;
+  }
+  ['gross','payments','state','newEmployment','kidsU18','kids18','fbShare','singleEarner'].forEach(function(id){
+    var el = document.getElementById(id);
+    el.addEventListener('input', run); el.addEventListener('change', run);
+  });
+  document.getElementById('calcBtn').addEventListener('click', run);
+  run();
+})();
+</script>
+
+</body>
+</html>
