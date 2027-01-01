@@ -146,3 +146,6 @@ summary{cursor:pointer;font-weight:600}
 .verdict.ok{border-color:var(--good);color:var(--good)}
 .verdict.warn{border-color:var(--gold);color:#7A5A18}
 .verdict.bad{border-color:var(--bad);color:var(--bad)}
+
+.verify + h1{margin-top:30px}
+.tool + .tool{margin-top:22px}
