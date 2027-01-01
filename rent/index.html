@@ -17,12 +17,12 @@
 </head>
 <body>
 <header class="site"><div class="wrap">
-  <a class="brand" href="../"><img class="logo" src="../assets/logo.svg" alt="" width="32" height="32"> النمسا بالعربي</a>
+  <a class="brand" href="../">النمسا بالعربي</a>
   <nav class="main"><a href="../">الرئيسية</a><a href="../salary/">حاسبة الراتب</a><a href="../benefits/">معونة الطفل</a><a href="../rent/">فحص الإيجار</a><a href="../papers/">دليل الأوراق</a><a href="../sources/">المصادر</a></nav>
 </div></header>
 <main class="wrap">
-<div class="verify"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span>آخر تحقق من الأرقام: <strong>1 كانون الثاني (يناير) 2027</strong></span><a href="../sources/">المصادر الرسمية</a></div>
-<div class="toolhead"><span class="toolicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 11.5 12 4l8.5 7.5"/><path d="M6 10.5V20h12v-9.5"/><path d="M10 20v-5h4v5"/></svg></span></div>
+<div class="verify"><span>آخر تحقق من الأرقام: <strong>1 كانون الثاني (يناير) 2027</strong></span><a href="../sources/">المصادر الرسمية</a></div>
+
 <h1>فحص الإيجار في النمسا 2027</h1>
 <p class="lead">هل الإيجار الذي تدفعه لبيت قديم (Altbau) ضمن الحد القانوني؟ أدخل الولاية والمساحة والإيجار الأساسي لتعرف الفرق.</p>
 <p class="meta">قيم Richtwertmiete سارية من 1 نيسان 2026 · سقف الزيادة السنوية في 2027: 2%</p>
@@ -96,7 +96,7 @@
 <p>قانون Richtwert يسمح برفع قيمة الإيجار المرجعية في 1 نيسان من كل سنة بنسبة محددة: 1% في 2026، و<strong>2% كحد أقصى في 1 نيسان 2027</strong>. أما مصاريف البناء (Betriebskosten) فتُحسب على أساس التكلفة الفعلية وليست مبلغًا ثابتًا. الزيادة في غير هذه الحالات تحتاج أساسًا قانونيًا أو موافقة.</p>
 <div class="note">هذا فحص أولي وليس تقييمًا قانونيًا ملزمًا. القانون يسمح بزوائد وحسومات على الموقع والتجهيز تصل إلى 30%، وفي فيينا «بدل موقع» (Lagezuschlag) بقواعد خاصة. إذا كان الفرق كبيرًا، خذ العقد إلى <a href="https://www.arbeiterkammer.at/beratung/wohnen/miete/index.html" target="_blank" rel="noopener">غرفة العمال (AK)</a> أو <a href="https://www.mietervereinigung.at/" target="_blank" rel="noopener">جمعية المستأجرين</a> — الفحص مجاني أو رمزي، وقد يُعيد لك المال.</div>
 
-<section class="sources"><h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7 0l2-2a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-2 2a5 5 0 0 0 7 7l1-1"/></svg> المصادر الرسمية</h2>
+<section class="sources"><h2>المصادر الرسمية</h2>
 <p class="small">كل رقم في هذه الصفحة مأخوذ من هذه المصادر. آخر تحقق: <strong>1 كانون الثاني (يناير) 2027</strong>.</p>
 <ul class="src"><li><a href="https://www.statistik.at/fileadmin/pages/2114/VOe_Richtwerte_Kategoriemieten_20260401.pdf" rel="nofollow noopener" target="_blank">Statistik Austria — Richtwerte und Kategoriebeträge ab 1.4.2026 (PDF)</a></li><li><a href="https://www.statistik.at/statistiken/bevoelkerung-und-soziales/wohnen/richtwerte-und-kategoriebetraege" rel="nofollow noopener" target="_blank">Statistik Austria — صفحة Richtwerte und Kategoriebeträge</a></li><li><a href="https://www.ris.bka.gv.at/" rel="nofollow noopener" target="_blank">Richtwertgesetz §5 — سقف الزيادة (1% في 2026 و2% في 1.4.2027)</a></li><li><a href="https://www.arbeiterkammer.at/beratung/wohnen/miete/index.html" rel="nofollow noopener" target="_blank">Arbeiterkammer — الإيجار في البيوت القديمة والحدود القانونية</a></li></ul></section>
 </main>
@@ -130,9 +130,9 @@
     document.getElementById('r-diff').textContent = (perM2-rw>=0?'+':'')+f2.format(perM2-rw)+' عن قيمة الولاية';
     document.getElementById('r-2027').textContent=f2.format(max*1.02);
     var verdict='';
-    if (rent<=max) verdict='<div class="big"><div class="box" style="background:#eef7f1;border-color:#cfe8d9"><div class="k">النتيجة</div><div class="v" style="color:#1c7c54;font-size:20px">ضمن الحد القانوني</div><div class="s">إيجارك الأساسي أقل أو يساوي الحد المحسوب لهذه المساحة.</div></div></div>';
-    else if (rent<=max*1.3) verdict='<div class="big"><div class="box" style="background:#fdf7ea;border-color:#ecdcb8"><div class="k">النتيجة</div><div class="v" style="color:#8a6a1f;font-size:20px">فوق الحد، وقد يكون مشروعًا</div><div class="s">القانون يسمح بزوائد تصل إلى 30% على الموقع والتجهيز. اطلب من المالك تفصيل الزوائد.</div></div></div>';
-    else verdict='<div class="big"><div class="box" style="background:#fbf0f0;border-color:#eed3d3"><div class="k">النتيجة</div><div class="v" style="color:#a83232;font-size:20px">أعلى من الحد بكثير</div><div class="s">الفرق كبير ويستحق فحصًا لدى AK أو جمعية المستأجرين قبل التوقيع أو الدفع.</div></div></div>';
+    if (rent<=max) verdict='<p class="verdict ok">ضمن الحد القانوني</p><p class="small">إيجارك الأساسي أقل أو يساوي الحد المحسوب لهذه المساحة.</p>';
+    else if (rent<=max*1.3) verdict='<p class="verdict warn">فوق الحد، وقد يكون مشروعًا</p><p class="small">القانون يسمح بزوائد تصل إلى 30% على الموقع والتجهيز. اطلب من المالك تفصيل الزوائد.</p>';
+    else verdict='<p class="verdict bad">أعلى من الحد بكثير</p><p class="small">الفرق كبير ويستحق فحصًا لدى غرفة العمال أو جمعية المستأجرين قبل التوقيع أو الدفع.</p>';
     document.getElementById('r-verdict').innerHTML=verdict;
     var rows='';
     rows += '<tr><td>قيمة Richtwert للولاية</td><td class="num">'+f2.format(rw)+' / م²</td></tr>';
