@@ -1,4 +1,14 @@
 /* النمسا بالعربي — editorial system */
+
+/* typefaces (self-hosted) */
+@font-face{font-family:"PlexAr";src:url("fonts/plex-arabic-400.woff2") format("woff2");font-weight:400;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF}
+@font-face{font-family:"PlexAr";src:url("fonts/plex-arabic-500.woff2") format("woff2");font-weight:500;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E,U+2010-2011,U+204F,U+2E41}
+@font-face{font-family:"PlexAr";src:url("fonts/plex-arabic-600.woff2") format("woff2");font-weight:600;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E,U+2010-2011,U+204F,U+2E41}
+@font-face{font-family:"PlexAr";src:url("fonts/plex-arabic-700.woff2") format("woff2");font-weight:700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E,U+2010-2011,U+204F,U+2E41}
+@font-face{font-family:"PlexAr";src:url("fonts/plex-latin-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"PlexAr";src:url("fonts/plex-latin-600.woff2") format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"PlexAr";src:url("fonts/plex-latin-700.woff2") format("woff2");font-weight:700;font-display:swap}
+
 :root{
   --ink:#12211E; --ink-soft:#3C4A46; --muted:#6E7A74;
   --paper:#FBF9F4; --surface:#FFFFFF;
@@ -6,7 +16,7 @@
   --teal:#0F5F58; --teal-deep:#0A443F; --gold:#A8863C;
   --good:#1E6B4A; --bad:#93322F;
   --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua","Times New Roman",serif;
-  --ar:"Noto Naskh Arabic","Noto Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;
+  --ar:"PlexAr","Noto Naskh Arabic","Noto Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;
 }
 *{box-sizing:border-box}
 html,body{margin:0;padding:0}
@@ -20,7 +30,8 @@ a:hover{border-bottom-color:var(--teal);color:var(--teal-deep)}
 header.site{background:var(--surface);border-bottom:1px solid var(--line)}
 header.site .wrap{display:flex;align-items:baseline;justify-content:space-between;gap:24px;min-height:68px;flex-wrap:wrap}
 .brand{font-size:20px;font-weight:700;letter-spacing:.01em;border:0;color:var(--ink);padding:18px 0 14px;position:relative}
-.brand::after{content:"";position:absolute;inset-inline-start:0;bottom:10px;width:34px;height:2px;background:var(--gold)}
+.brand{display:inline-flex;align-items:center;gap:10px}
+.brand svg{width:26px;height:26px;flex:none}
 nav.main{display:flex;gap:22px;flex-wrap:wrap;font-size:14.5px;padding:18px 0 14px}
 nav.main a{border:0;color:var(--muted);letter-spacing:.01em}
 nav.main a:hover{color:var(--ink)}
@@ -149,3 +160,8 @@ summary{cursor:pointer;font-weight:600}
 
 .verify + h1{margin-top:30px}
 .tool + .tool{margin-top:22px}
+
+/* tool icon in home list */
+.tools h3{display:flex;align-items:center;gap:9px}
+.ti{width:22px;height:22px;flex:none;stroke:var(--ink-soft);stroke-width:1.5;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.tools li:hover .ti{stroke:var(--teal-deep)}
