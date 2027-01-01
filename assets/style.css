@@ -150,6 +150,8 @@ summary{cursor:pointer;font-weight:600}
 .pcard dl{margin:0 0 8px;font-size:15px}
 .pcard dt{font-weight:700;color:var(--ink);margin-top:10px;font-size:13px;letter-spacing:.04em}
 .pcard dd{margin:2px 0 0;color:var(--ink-soft)}
+.pguide{margin:10px 0 8px;font-size:14px}
+.pguide a{border:0;font-weight:600;color:var(--teal-deep)}
 
 /* verdict lines */
 .verdict{font-family:var(--serif);font-size:20px;font-weight:600;margin:18px 0 6px;

@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حاسبة إعانة البطالة في النمسا 2027: كم يدفع AMS؟ | النمسا بالعربي</title>
+<meta name="description" content="احسب إعانة البطالة من AMS في النمسا 2027: 55% من صافي دخلك اليومي، الزيادة العائلية 0.97 يورو، والمبلغ التكميلي حتى حد الفقر.">
+<link rel="stylesheet" href="../../assets/style.css">
+<link rel="icon" href="../../assets/logo.svg" type="image/svg+xml">
+<meta name="google-site-verification" content="cGhfO9tEr4ppaSo-NeDpNIH9HVYRWdU2FbCruxKMAQs" />
+<meta property="og:title" content="حاسبة إعانة البطالة في النمسا 2027: كم يدفع AMS؟ | النمسا بالعربي">
+<meta property="og:description" content="احسب إعانة البطالة من AMS في النمسا 2027: 55% من صافي دخلك اليومي، الزيادة العائلية 0.97 يورو، والمبلغ التكميلي حتى حد الفقر.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AT">
+<meta property="og:url" content="https://alnemsa.github.io/salary/arbeitslosengeld-rechner/">
+<link rel="canonical" href="https://alnemsa.github.io/salary/arbeitslosengeld-rechner/">
+
+<script data-goatcounter="https://alnemsa.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="../../"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 36c0 12.5 9.8 20 22 20s22-7.5 22-20" fill="none" stroke="#0F5F58" stroke-width="6" stroke-linecap="round"/><circle cx="32" cy="17" r="6" fill="#A8863C"/></svg><span>النمسا بالعربي</span></a>
+  <nav class="main"><a href="../../">الرئيسية</a><a href="../../salary/">حاسبة الراتب</a><a href="../../benefits/">معونة الطفل</a><a href="../../rent/">فحص الإيجار</a><a href="../../papers/">دليل الأوراق</a><a href="../../sources/">المصادر</a></nav>
+</div></header>
+<main class="wrap">
+<div class="verify"><span>آخر تحقق من الأرقام: <strong>1 كانون الثاني (يناير) 2027</strong></span><a href="../../sources/">المصادر الرسمية</a></div>
+
+<h1>حاسبة إعانة البطالة في النمسا 2027</h1>
+<p class="lead">أدخل راتبك الأخير لتعرف كم يدفع لك AMS شهريًا بعد فقدان العمل: الأساس، بدل العائلة، والحد الأدنى.</p>
+<p class="meta">مبنية على قواعد AMS لعام 2027 · التقدير استرشادي، والقرار النهائي لـ AMS</p>
+
+<div class="tool" id="ams-tool">
+  <div class="row">
+    <div class="field">
+      <label for="gross">راتبك الإجمالي الشهري قبل فقدان العمل (Brutto)</label>
+      <input type="number" id="gross" value="3000" min="0" step="50" inputmode="decimal">
+      <div class="hint">الراتب الشهري في عقدك، لا الراتب السنوي.</div>
+    </div>
+    <div class="field">
+      <label for="payments">عدد الدفعات في السنة</label>
+      <select id="payments">
+        <option value="14" selected>14 راتبًا (13 و14 شائعان)</option>
+        <option value="12">12 راتبًا</option>
+      </select>
+    </div>
+  </div>
+  <div class="row">
+    <div class="field">
+      <label for="state">الولاية</label>
+      <select id="state">
+        <option value="Wien">فيينا (Wien)</option>
+        <option value="Niederösterreich">النمسا السفلى</option>
+        <option value="Oberösterreich">النمسا العليا</option>
+        <option value="Salzburg">سالزبورغ</option>
+        <option value="Steiermark">شتايرمارك</option>
+        <option value="Tirol">تيرول</option>
+        <option value="Kärnten">كارينثيا</option>
+        <option value="Vorarlberg">فورارلبرغ</option>
+        <option value="Burgenland">بورغنلاند</option>
+      </select>
+    </div>
+    <div class="field">
+      <label>عقد العمل</label>
+      <div class="check"><input type="checkbox" id="newEmployment"><label for="newEmployment">عقدي بدأ في 2027</label></div>
+      <div class="hint">يغيّر تأمين البطالة قليلًا، وبالتالي صافي دخلك الذي تُحسب منه الإعانة.</div>
+    </div>
+  </div>
+  <div class="row">
+    <div class="field">
+      <label for="kids">أطفال لديهم معونة طفل</label>
+      <input type="number" id="kids" value="0" min="0" max="10" step="1">
+    </div>
+    <div class="field">
+      <label>الشريك/الشريكة</label>
+      <div class="check"><input type="checkbox" id="partner"><label for="partner">شريك بلا دخل أو بدخل تحت 551.10 يورو</label></div>
+    </div>
+  </div>
+  <button class="go" id="calcBtn" type="button">احسب الإعانة</button>
+</div>
+
+<div class="tool results" id="out" hidden>
+  <div class="big">
+    <div class="box"><div class="k">الإعانة اليومية</div><div class="v" id="r-daily">—</div><div class="s" id="r-daily-sub"></div></div>
+    <div class="box"><div class="k">ما يعادل شهرًا (30 يومًا)</div><div class="v" id="r-month">—</div><div class="s">AMS يدفع بعدد الأيام، والشهر يختلف بين 28 و31</div></div>
+    <div class="box"><div class="k">صافي دخلك اليومي (الأساس)</div><div class="v" id="r-netdaily">—</div><div class="s">منه تُحسب الـ 55%</div></div>
+  </div>
+
+  <h3>من أين جاء الرقم</h3>
+  <table><tbody id="r-detail"></tbody></table>
+  <p class="small" id="r-note"></p>
+</div>
+
+<h2>كيف يحسب AMS الرقم</h2>
+<p>الطريقة ليست 55% من راتبك الحالي مباشرة، بل من <strong>أساس الاشتراك الشهري</strong> المسجّل عند صندوق التأمين:</p>
+<ol>
+  <li>يأخذ AMS <strong>آخر 12 أساس اشتراك شهري</strong>، لكن ليس الأشهر الأخيرة قبل الطلب مباشرة — فهي داخل «مهلة التصحيح» السنوية ولا تُحتسب. عمليًا: أساسات تعود إلى ما بين سنة وسنتين قبل الطلب.</li>
+  <li>تُضاف الرواتب الإضافية (13 و14) باحتساب <strong>سُدس</strong> إضافي على الأساس الشهري.</li>
+  <li>يُحوَّل الأساس الإجمالي إلى <strong>صافي</strong> بعد التأمينات وضريبة الأجر.</li>
+  <li><strong>55%</strong> من الصافي اليومي = المبلغ الأساسي.</li>
+</ol>
+<p>الحاسبة هنا تستخدم راتبك الحالي أساسًا، فتعطي تقديرًا لما سيحصل عليه من دخله مستقر. إذا عملت أشهرًا قليلة، أو كان دخلك متغيّرًا، أو كنت في تدريب سابق، فالرقم الحقيقي قد يختلف.</p>
+
+<h2>الزوائد والحد الأدنى</h2>
+<table><thead><tr><th>البند</th><th class="num">المبلغ 2027</th></tr></thead><tbody>
+<tr><td>المبلغ الأساسي</td><td class="num">55% من الصافي اليومي</td></tr>
+<tr><td>زيادة عائلية لكل شخص مُعال</td><td class="num">0.97 يورو يوميًا</td></tr>
+<tr><td>حد الفقر المرجعي للأعزب (شهريًا)</td><td class="num">1,351.57 يورو</td></tr>
+<tr><td>سقف الإعانة مع الزيادة التكميلية</td><td class="num">60% من الصافي اليومي (80% مع زيادات عائلية)</td></tr>
+<tr><td>بدل دورة تدريب من AMS</td><td class="num">2.76 يورو يوميًا (×3 بعد 4 أشهر، ×5 بعد سنة)</td></tr>
+</tbody></table>
+<p>الزيادة العائلية تُمنح لكل طفل له معونة طفل، وللشريك الذي لا يتجاوز دخله حد العمل البسيط (551.10 يورو شهريًا). والمبلغ التكميلي لمن يقل مبلغه عن حد الفقر: يرفعه AMS إلى حد الفقر، لكن ليس فوق 60% من صافي دخله (أو 80% مع الزيادات العائلية).</p>
+
+<h2>كم تستمر الإعانة</h2>
+<table><thead><tr><th>الحالة</th><th class="num">المدة</th></tr></thead><tbody>
+<tr><td>الحد الأساسي</td><td class="num">20 أسبوعًا</td></tr>
+<tr><td>3 سنوات عمل مؤمَّن</td><td class="num">30 أسبوعًا</td></tr>
+<tr><td>40 سنة أو أكثر، و6 سنوات عمل في آخر 10</td><td class="num">39 أسبوعًا</td></tr>
+<tr><td>50 سنة أو أكثر، و9 سنوات عمل في آخر 15</td><td class="num">52 أسبوعًا</td></tr>
+</tbody></table>
+<p>بعد انتهاء المدة يمكن الانتقال إلى <strong>المساعدة الاجتماعية للمتعطلين</strong> (Notstandshilfe)، وهي أقل مبلغًا وتخضع لفحص الدخل. وللأسر التي لا تكفيها، تُضاف <a href="../../benefits/sozialhilfe/">المساعدة الاجتماعية</a>.</p>
+
+<h2>شروط الاستحقاق</h2>
+<ul>
+  <li><strong>عمل مؤمَّن سابق</strong>: 52 أسبوعًا خلال 24 شهرًا لأول طلب، أو 28 أسبوعًا خلال 12 شهرًا لمن استلم الإعانة سابقًا، أو 26 أسبوعًا لمن هو تحت 25 سنة في أول طلب.</li>
+  <li><strong>القدرة والاستعداد</strong>: أن تكون قادرًا على العمل ومستعدًا لقبول عمل 20 ساعة أسبوعيًا على الأقل (16 ساعة إذا كنت مسؤولًا عن طفل تحت 10 سنوات بلا رعاية متاحة).</li>
+  <li><strong>السكن في النمسا</strong> والتوفر لخدمات AMS.</li>
+</ul>
+<p>العمل البسيط تحت 551.10 يورو شهريًا لا يُحتسب ضمن أسابيع التأمين، لأنه بلا تأمين بطالة.</p>
+
+<h2>الطلب وما يوقف الدفع</h2>
+<p>الطلب عبر <strong>MeinAMS</strong> أو شخصيًا في أقرب فرع، ويُقدَّم في أول يوم بطالة أو قبل ثلاثة أسابيع من تاريخ انتهاء العمل إن كنت تعرفه. الدفع شهريًا في اليوم الثامن تقريبًا من الشهر التالي، ويُفضّل التحويل البنكي على الاستلام من البريد.</p>
+<p>منذ 1 تموز 2025: بعد أي انقطاع — سفر، مرض، عمل مؤقت — يجب إعادة التسجيل <strong>فورًا</strong>، والدفع يبدأ من يوم إعادة التسجيل. وأي مرض يحتاج شهادة طبية من اليوم الأول تُسلَّم إلى AMS. رفض عرض عمل مناسب أو التخلف عن موعد تدريب يوقف الدفعة.</p>
+
+<div class="note"><strong>تقدير لا قرار:</strong> هذه الحاسبة تعطي رقمًا استرشاديًا بالطريقة الرسمية، وليست قرارًا من AMS. أساس الحساب الفعلي يعود إلى أشهر قد تكون قبل سنة أو سنتين، ويختلف مع فترات المرض والتدريب والعمل الجزئي. الرقم الملزم يصدر من AMS في قرار الاستحقاق، ويمكن الاعتراض عليه.</div>
+<section class="sources"><h2>المصادر الرسمية</h2>
+<p class="small">كل رقم في هذه الصفحة مأخوذ من هذه المصادر. آخر تحقق: <strong>1 كانون الثاني (يناير) 2027</strong>.</p>
+<ul class="src"><li><a href="https://www.ams.at/arbeitsuchende/arbeitslos-was-tun/geld-vom-ams/arbeitslosengeld" rel="nofollow noopener" target="_blank">AMS — إعانة البطالة: الشروط وطريقة الحساب والمدة</a></li><li><a href="https://www.oesterreich.gv.at/de/themen/steuern_und_finanzen/unterstuetzungen_beihilfen_und_foerderungen/unterstuetzungen_bzw_beihilfen_fuer_arbeitsuchende_sowie_arbeitgeber/1/1/Seite.3610013" rel="nofollow noopener" target="_blank">oesterreich.gv.at — مبلغ الإعانة: الأساس والزوائد العائلية والمبلغ التكميلي</a></li><li><a href="https://www.ams.at/arbeitsuchende/arbeitslos-was-tun/massgebliche-werte" rel="nofollow noopener" target="_blank">AMS — القيم المعتمدة: حد الفقر وبدل العائلة والحد الأدنى للأجر</a></li><li><a href="https://www.pv.at/web/aktuelle-werte" rel="nofollow noopener" target="_blank">PV — معدلات التعويض 2027: 1,351.57 يورو للأعزب</a></li><li><a href="https://www.sozialleistungen.at/b/Familienzuschlag" rel="nofollow noopener" target="_blank">Sozialleistungen.at — الزيادة العائلية في إعانة البطالة (0.97 يورو يوميًا)</a></li></ul></section>
+</main>
+<footer class="site"><div class="wrap">
+  <div>
+    <strong>النمسا بالعربي</strong> — معلومات عن المال والأوراق في النمسا.<br>
+    معلومات عامة، وليست استشارة ضريبية أو قانونية. آخر تحقق من الأرقام: 1 كانون الثاني (يناير) 2027.
+  </div>
+  <div>
+    <a href="../../sources/">المصادر</a> ·
+    <a href="../../method/">طريقة الحساب</a> ·
+    <a href="../../about/">عن الموقع</a> ·
+    <a href="../../privacy/">الخصوصية</a> ·
+    <a href="../../imprint/">بيانات الناشر</a>
+  </div>
+</div></footer>
+
+<script src="../../assets/calc.js"></script>
+<script>
+(function(){
+  var A = window.ATCalc;
+  var fmt = new Intl.NumberFormat('de-AT',{style:'currency',currency:'EUR',minimumFractionDigits:2,maximumFractionDigits:2});
+  var AZR = 1351.57 / 30;   /* Ausgleichszulagenrichtsatz 2027, Tageswert */
+  function num(id){ return parseFloat(document.getElementById(id).value.replace(',','.'))||0; }
+  function run(){
+    var gross = num('gross');
+    var payments = parseInt(document.getElementById('payments').value,10);
+    var r = A.calc({gross:gross, state:document.getElementById('state').value, payments:payments,
+                    newEmployment:document.getElementById('newEmployment').checked,
+                    childrenU18:0, children18:0, fbShare:0, singleEarner:false});
+    var netDaily = r.netAnnual/365;
+    var base = 0.55*netDaily;
+    var persons = num('kids') + (document.getElementById('partner').checked?1:0);
+    var fz = 0.97*persons;
+    var cap = (fz>0?0.80:0.60)*netDaily;
+    var top = 0;
+    if (base < AZR) { top = Math.max(0, Math.min(AZR - base, cap - base - fz)); }
+    var daily = base + fz + top;
+
+    document.getElementById('out').hidden = false;
+    document.getElementById('r-daily').textContent = fmt.format(daily);
+    document.getElementById('r-daily-sub').textContent = (top>0?'مع المبلغ التكميلي':'55% من الصافي اليومي');
+    document.getElementById('r-month').textContent = fmt.format(daily*30);
+    document.getElementById('r-netdaily').textContent = fmt.format(netDaily);
+
+    var d = '';
+    d += '<tr><td>صافي راتبك الشهري</td><td class="num">'+fmt.format(r.netMonthly)+'</td></tr>';
+    d += '<tr><td>صافي السنة كاملة</td><td class="num">'+fmt.format(r.netAnnual)+'</td></tr>';
+    d += '<tr><td>الصافي اليومي (÷ 365)</td><td class="num">'+fmt.format(netDaily)+'</td></tr>';
+    d += '<tr><td><strong>المبلغ الأساسي (55%)</strong></td><td class="num"><strong>'+fmt.format(base)+'</strong></td></tr>';
+    if (fz>0) d += '<tr><td>زيادة عائلية ('+persons+' شخصًا × 0.97)</td><td class="num">+ '+fmt.format(fz)+'</td></tr>';
+    if (top>0) d += '<tr><td>مبلغ تكميلي حتى حد الفقر</td><td class="num">+ '+fmt.format(top)+'</td></tr>';
+    d += '<tr><td><strong>الإجمالي اليومي</strong></td><td class="num"><strong>'+fmt.format(daily)+'</strong></td></tr>';
+    d += '<tr><td>ما يعادل 30 يومًا</td><td class="num">'+fmt.format(daily*30)+'</td></tr>';
+    document.getElementById('r-detail').innerHTML = d;
+
+    var note = '';
+    if (gross < 551.10) note = 'دخلك تحت حد العمل البسيط (551.10 يورو): هذا العمل لا يبني حقًا في إعانة البطالة، والحاسبة هنا لا تنطبق عليك.';
+    else if (top>0) note = 'مبلغك الأساسي أقل من حد الفقر (1,351.57 يورو شهريًا)، فيُرفع بمبلغ تكميلي — لكن ليس فوق 60% من صافي دخلك اليومي، أو 80% إن كانت لك زيادات عائلية.';
+    else note = 'الإعانة معفاة من ضريبة الدخل، لكنها تُحتسب في حساب نسبتك الضريبية للسنة.';
+    document.getElementById('r-note').textContent = note;
+  }
+  ['gross','payments','state','newEmployment','kids','partner'].forEach(function(id){
+    var el = document.getElementById(id);
+    el.addEventListener('input', run); el.addEventListener('change', run);
+  });
+  document.getElementById('calcBtn').addEventListener('click', run);
+  run();
+})();
+</script>
+
+</body>
+</html>
